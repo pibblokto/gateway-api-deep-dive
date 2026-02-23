@@ -1,0 +1,3 @@
+domain: gwtest.mukinabaht.com
+cloudflare:
+  apiToken: null
