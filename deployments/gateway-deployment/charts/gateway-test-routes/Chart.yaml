@@ -1,0 +1,7 @@
+apiVersion: v2
+name: gateway-test-routes
+description: A Helm chart for Gateway API test routes
+
+type: application
+
+version: 0.0.1

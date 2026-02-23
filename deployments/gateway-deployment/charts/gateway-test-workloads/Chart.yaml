@@ -1,0 +1,7 @@
+apiVersion: v2
+name: gateway-test-workloads
+description: A Helm chart for Gateway API test deployment
+
+type: application
+
+version: 0.0.1
